@@ -1,7 +1,7 @@
 {
   "document_type": "xylona.game_definition",
   "schema_version": 1,
-  "content_hash": "sha256:c95edfbdeaf7bca67ae98dfeff8043eb670a8241cdd412f9e836eade3961cebc",
+  "content_hash": "sha256:cc9e087da27697e96f2c4894de1f9a08b93a0f179f90794c7644b324129fbafd",
   "game": {
     "id": "valheim",
     "name": "Valheim",
@@ -101,7 +101,7 @@
         "-port",
         "{{PORT}}"
       ],
-      "label": "Game port",
+      "label": "Game port (Steam uses this port and the next)",
       "managed_source": "game_server.port"
     },
     {
@@ -152,7 +152,7 @@
         "-public",
         "1"
       ],
-      "label": "Public discovery (0 private / 1 listed; requires restart)"
+      "label": "Server listing (0 hidden, 1 listed; restart to apply)"
     }
   ],
   "windows_start_args_template": [
@@ -195,7 +195,7 @@
         "-port",
         "{{PORT}}"
       ],
-      "label": "Game port",
+      "label": "Game port (Steam uses this port and the next)",
       "managed_source": "game_server.port"
     },
     {
@@ -246,7 +246,7 @@
         "-public",
         "1"
       ],
-      "label": "Public discovery (0 private / 1 listed; requires restart)"
+      "label": "Server listing (0 hidden, 1 listed; restart to apply)"
     }
   ],
   "start_arg_blocklist": [],
